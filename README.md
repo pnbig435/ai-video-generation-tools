@@ -25,6 +25,13 @@ AI驱动的文字转视频平台
 - 内置库存素材和BGM，支持旁白与自动场景切换；可做批量更新。
 - 对“内容再利用”特别友好，把存量长文快速转成数十条短视频。
 
+## [videos.social](https://videos.social/?utm_source=pnbig435-ai-video-generation-tools&utm_medium=directory&utm_campaign=listing-wave-d)
+把博客、PDF 和提示词转成可编辑的无脸视频
+
+- 面向内容营销和社交短视频：输入博客、PDF 或提示词，生成可编辑的脚本、分镜和配音，而不是一次锁定的重生成。
+- 适用：需要把长文转成短视频的创作者和营销团队。
+- 起步：免费 1 次渲染；积分包从 $10 起；1 积分 = 1 次渲染。上手只需一次导出，适合先验证成片再购买。
+
 ## [InVideo](https://invideo.io)
 模板驱动的一站式视频创作
 
